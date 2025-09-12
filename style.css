@@ -1,0 +1,52 @@
+        /* Custom CSS for enhancements beyond Tailwind */
+        .hero-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .destination-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+        .toggle-menu {
+            display: none;
+        }
+        @media (max-width: 768px) {
+            .toggle-menu {
+                display: block;
+            }
+            .nav-links {
+                display: none;
+            }
+            .nav-links.active {
+                display: flex;
+                flex-direction: column;
+                background: rgba(0,0,0,0.8);
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                text-align: center;
+                padding: 20px;
+            }
+        }
+        .carousel {
+            overflow: hidden;
+            position: relative;
+        }
+        .carousel-inner {
+            display: flex;
+            transition: transform 0.5s ease;
+        }
+        .carousel-item {
+            min-width: 100%;
+            display: none;
+        }
+        .carousel-item.active {
+            display: block;
+        }
+        .form-bg {
+            background: linear-gradient(45deg, #f093fb 0%, #f5576c 100%);
+        }
+        footer {
+            background: #2d3748;
+        }
